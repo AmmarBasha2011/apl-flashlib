@@ -1,3 +1,5 @@
+Last updated: 2026-12-29
+
 # مكتبة flashlib للغة APL
 
 مكتبة flashlib للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `flashlib`.
