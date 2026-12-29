@@ -1,0 +1,20 @@
+{
+  "name": "flashlib",
+  "package": "flashlib",
+  "version": "1.0.0",
+  "title": "مكتبة flashlib للغة APL",
+  "description": "مكتبة flashlib للغة APL. كلمات عربية للغة APL تلف حزمة flashlib.",
+  "entry": "flashlib_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "flashlib"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "flashlib"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-flashlib"
+}
